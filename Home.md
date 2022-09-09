@@ -1,6 +1,6 @@
 Welcome to the document for Short Night!
 
-> English: [The night is short, walk on girl.](https://github.com/FoXZilla/short-night/wiki/English)
+> English: [The night is short, walk on girl!](english/Short-Night-Documentation)
 
 > 中文：[春宵苦短，少女前进吧！](中文文档)
 
