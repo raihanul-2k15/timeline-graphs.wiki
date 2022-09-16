@@ -1,8 +1,10 @@
+Here the CSS classes of DOM elements created by Short-Night is documented
+
 Every element created by short-night has a `.short-night` class.
 
 Every element created by a component has a class named by theme name of itself.
 
-Every element created by one component has a class named by name of the component.
+Every element created by one component has a class named by name of the component itself.
 
 ```
 .timeline
